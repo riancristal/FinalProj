@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Online Escape Room Puzzle</title>
+   <link rel="icon" type="image/png" href="fab.png">
+   <link rel="stylesheet" href="gamestyle.css">
+</head>
+
+<body>
+
+   <h2 id="timer">Time left: 60s</h2>
+   <div class="box align-right">
+      <div id="level1" class="level">
+         <h2>Level 1</h2>
+         <p style="font-size:30px;">Ending all forms of discrimination and violence against women and girls, and
+            ensuring equal opportunities for leadership, falls under which goal?</p>
+         <button class="hint-btn" onclick="showHint(1)">Hint</button>
+         <p id="hint1" class="hint-text hidden">This goal specifically targets the empowerment of half the world's
+            population.</p>
+         <input type="text" id="answer1" placeholder="Enter your answer">
+         <br>
+         <button onclick="checkLevel1()">Submit</button>
+         <p id="msg1"></p>
+      </div>
+
+      <div id="level2" class="level hidden">
+         <h2>Level 2</h2>
+         <p>
+            Achieving food security, improving nutrition, and promoting sustainable agriculture is the primary focus of
+            which Sustainable Development Goal?
+         </p>
+         <button class="hint-btn" onclick="showHint(2)">Hint</button>
+         <p id="hint2" class="hint-text hidden">This goal directly addresses the physical need for nourishment and the
+            systems that produce our food.</p>
+         <input type="text" id="answer2" placeholder="Enter your answer">
+         <br>
+         <button onclick="checkLevel2()">Submit</button>
+         <p id="msg2"></p>
+      </div>
+
+      <div id="level3" class="level hidden">
+         <h2>Level 3</h2>
+         <p>
+            Which SDG aims to eradicate extreme poverty for all people everywhere, ensuring social protection systems
+            for the vulnerable?
+         </p>
+         <button class="hint-btn" onclick="showHint(3)">Hint</button>
+         <p id="hint3" class="hint-text hidden">This goal is often considered the most fundamental step towards a decent
+            standard of living, placing it right at the top of the list.</p>
+         <input type="text" id="answer3" placeholder="Enter your answer">
+         <br>
+         <button onclick="checkLevel3()">Submit</button>
+         <p id="msg3"></p>
+      </div>
+      <div id="win" class="hidden">
+         <h2 class="success">You Escaped!!! </h2>
+
+         <p>You completed all levels!</p>
+         <button onclick="location.reload()">Play Again</button>
+         <button class="exit-btn" onclick="exitGame()">Exit Game</button>
+
+      </div>
+   </div>
+   <script src="gamescript.js"></script>
+</body>
+
+</html>

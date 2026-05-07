@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level_3</title>
+    <link rel="icon" type="image/png" href="fab.png">
+
+</head>
+<style>
+
+    body {
+        background-image: url("Level3_bg.jpg");
+        background-attachment: scroll;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center 50% 50%;
+    }
+
+    #table1 {
+        width: 800px;
+        height: 500px;
+
+        margin-top: 70px;
+        margin-left: 50px;
+
+        background-image: url("Level3_image.jpg");
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+    }
+
+    #p1 {
+        color: white;
+        font-style: italic;
+        text-align: left;
+
+        margin-top: 40px;
+        margin-left: 50px;
+        width: 500;
+        font-size: 40px;
+    }
+
+    #td2 {
+        color: white;
+        width: 500px;
+    }
+
+    #myAnswer {
+        margin-top: 200px;
+        margin-left: 233px;
+        margin-bottom: 35px;
+        border-radius: 50px;
+        text-align: center;
+        border-color: white;
+        width: 317px;
+        height: 60px;
+        font-size: 20px;
+    }
+
+    #divQuestion {
+        color: white;
+        font-size: 20px;
+        text-align: justify;
+        display: block;
+        min-height: 50px;
+        z-index: 10;
+    }
+
+    #button1 {
+        margin-top: 30px;
+        margin-left: 300px;
+
+        width: 80px;
+        height: 40px;
+
+        border-radius: 50px;
+    }
+
+    #button2 {
+        margin-top: 30px;
+        margin-left: 50px;
+
+        width: 80px;
+        height: 40px;
+
+        border-radius: 50px;
+    }
+
+    #button3 {
+        margin-top: 30px;
+        margin-left: 50px;
+
+        width: 80px;
+        height: 40px;
+
+        border-radius: 50px;
+    }
+    dialog {
+        width: 30%;
+        margin-left: 100px;
+        margin-top: 400px;
+        
+    }
+    h2{
+        margin-left: 60px;
+        color: aliceblue;
+    }
+    
+</style>
+
+<body>
+    <table id="table1" border="1">
+        <tr>
+            <td>
+                <p id="p1">Level 3 - Questions</p>
+                <center>
+                    <table id="table2" border="1" bordercolor="white" width="500">
+                        <tr>
+                            <td id="td2" heigth="150" style="vertical-align: middle; text-align: center;">
+                                <div id="divQuestion" style="color: white; font-size: 20px; padding: 20px;"></div>
+                            </td>
+                        </tr>
+                    </table>
+                </center>
+
+                <form id="ques">
+
+                    <input id="myAnswer" type="text" placeholder="Enter your answer">
+
+                </form>
+            </td>
+        </tr>
+    </table>
+
+
+    <h2>Time Remaining: <span id="timer" >30</span> seconds</h2>
+    <meta http-equiv="refresh" content="30;"url=nextpage.>
+
+    <button id="button1" type="button">Hint 1</button>
+    <dialog id = "hint1">
+        <p> It aims to enhance global macroeconomic stability and strengthen domestic resources mobilization,including international support to devloping countries for tax collection..</p>
+            <form method = "dialog">
+                <button id="btnclose">Close</button>
+            </form>
+    </dialog>
+
+    <button id="button2" type="button">Hint 2</button>
+    <dialog id = "hint2">
+        <p> This is goal connects all other goals together.</p>
+            <form method = "dialog1">
+                <button id="btnclose1">Close</button>
+            </form>
+    </dialog>
+
+    <button id="button3" type="button">Hint 3</button>
+    <dialog id = "hint3">
+        <p> This goal focus on global cooperations.</p>
+            <form method = "dialog2">
+                <button id="btnclose2">Close</button>
+            </form>
+    </dialog>
+    
+
+</body>
+
+<script>
+    window.onload = function() {
+
+        console.log ("Level 3 Loeded!.... Good Luck!")
+
+
+        const question = "This goal contains a specific target to increase the availability of high-quality, timely, and reliable data disaggregated by income and gender, age, and race. It is the only goal that focuses on the 'Means of Implementation' rather than a specific social or environmental issue.";
+        const answer = "SDG 17 PARTNERSHIP FOR THE GOALS";
+
+        const display = document.getElementById("divQuestion");
+        const quess = document.getElementById("ques");
+        const input = document.getElementById("myAnswer");
+
+        if (display) {
+            display.innerText = question;
+        }
+        if (quess) {
+            ques.onsubmit = function (refresh) {
+                refresh.preventDefault();
+
+                const ans = myAnswer.value.trim().toLowerCase();
+
+                if (ans === answer.toLowerCase()) {
+                    alert("CORRECT ANSWER YOU UNLOCK THIS LEVEL...")
+                    window.location.href = "Greetings.html";
+                } else if (ans === "") {
+                    alert("Enter an answer first.");
+                    return;
+                } else {
+                    alert("Incorrect Answer, please try again!");
+                }
+                input.value = "";
+            }
+    }
+}           
+            //Hint buttons
+            const dialog = document.getElementById("hint1");
+            const button1 = document.getElementById("button1");
+
+            button1.addEventListener("click", () => {
+                dialog.showModal();
+            });
+            const dialog1 = document.getElementById("hint2");
+            const button2 = document.getElementById("button2");
+
+            button2.addEventListener("click", () => {
+                dialog1.showModal();
+            });
+            const dialog2 = document.getElementById("hint3");
+            const button3 = document.getElementById("button3");
+
+            button3.addEventListener("click", () => {
+                dialog2.showModal();
+            })
+
+            //30s Timer
+            let timeleft = 30;
+            const timerElement = document.getElementById("timer");
+            const timerId = setInterval (() => {
+                timeleft--;
+
+
+                timerElement.textContent = timeleft;
+
+                if (timeleft <= 0){
+                    clearInterval(timerId);
+                    timerElement.textContent = "Time's Up!"
+                } 
+
+            },1000);
+
+</script>
+
+
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Escape Room Puzzle</title>
+    <link rel="icon" type="image/png" href="fab.png">
+
+    <style>
+        body {
+            background-color: rgb(24, 37, 1);
+
+        }
+
+        #wc {
+            color: darkgreen;
+            text-shadow: 2px 2px white;
+            font-weight: bolder;
+            width: 70%;
+            margin-top: 20px;
+            font-size: 70px;
+        }
+
+        fieldset {
+
+            border-radius: 20px;
+            margin-top: 25px;
+            box-shadow: 0px 1px 10px rgb(16, 16, 155);
+            text-align: justify;
+            background-color:rgb(6, 54, 6);
+            width: 70%;
+        }
+
+        .name {
+            color: rgb(207, 211, 207);
+            margin-bottom: 20px;
+            font-weight: bolder;
+            font-size: 35px;
+            text-shadow: 3px 2px 0px rgb(2, 91, 2);
+        }
+
+        label {
+            color: white;
+        }
+        #b1 {
+            font-weight: bolder;
+            font-size: 40px;
+            text-shadow: 2px 2px rgb(20, 64, 20);
+        }
+        #h3{
+            font-size: 35px;
+            font-weight: bold;
+            text-shadow: 2px 2px rgb(20, 64, 20);
+
+        }
+
+        #b2 {
+
+            font-weight: bolder;
+            font-size: 10px;
+        }
+
+        #p1 {
+            color: white;
+            font-size: 30px;
+            margin-left: 100px;
+            margin-right: 100px;
+            text-shadow: 2px 2px rgb(20, 64, 20);
+        }
+        #game {
+            color: white;
+            font-size: 30px;
+            
+            margin-bottom: 20px;
+            text-shadow: 2px 2px rgb(20, 64, 20);
+        }
+
+        button {
+            width: 100px;
+            height: 60px;
+            margin-top: 20px;
+            background-color: white;
+            color: rgb(14, 8, 8);
+            font-size: 25px;
+            font-family: 'Times New Roman', Times, serif;
+            border-radius: 15px;
+            box-shadow: 5px 5px 2px rgb(1, 25, 7);
+        }
+
+        button:hover {
+            background-color: rgb(6, 60, 6);
+            color: rgb(226, 239, 239);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <p id="wc">Welcome</p>
+    </center>
+
+    <form action="game.html">
+        <center>
+            <fieldset>
+                <legend class="name">Instruction</legend>
+
+                <label>
+                    <center><b id="b1">SDG Room</b></center> <br><br>
+
+                    <center>
+                        <p id="h3">How to Play</p>
+                    </center>
+                    <p id="p1">
+                        Step 1: Start<br>
+                        Click START from the main menu to enter Level 1
+                        <br><br>
+                        Step 2: Read & Answer<br>
+                        Each level shows one SDG question. Type your answer in the box:<br>
+                        - If it says "Enter your answer" type the SDG name<br>
+                        Click Submit.
+                        <br><br>
+                        Step 3: Beat the 60-Second Timer<br>
+                        You have "60 seconds per level". The timer is shown on screen.
+                        <br><br>
+                        Step 4: Watch Out for Resets<br>
+                        Important note: If your time runs out on ANY level, the game will show an alert, refresh, and send
+                        you
+                        back to Level 1. 
+                        <br>You have to start over from the beginning.
+                        <br><br>
+                        Step 5: Use Hints
+                        Click Hint if you're stuck.
+                        <br><br>
+                        Step 6: Escape
+                        Answer Level 1, 2, and 3 correctly within 60s each to unlock the room and win.
+                    </p>
+                    <br><br>
+                    <center>
+                        <fieldset>
+                            <legend class="name">Game Rules</legend>
+                            <label>
+                                <ul id = "game">
+                                <li> 60s time limit for every level, no pauses.</li><br>
+                                <li> Wrong answer = stay on the same level, the timer keeps running.</li><br>
+                                <li> Timeout = automatic alert + full reset to Level 1.</li><br>
+                                <li> Correct answer = proceed to the next level.</li>
+                                </ul>
+                            </label>
+                        </fieldset>
+                    </center>
+
+                </label>
+            </fieldset>
+        </center>
+        <center><button type="submit">PLAY</button></center>
+    </form>
+</body>
+</html>

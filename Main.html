@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Escape Room Puzzle</title>
+    <link rel="icon" type="image/png" href="fab.png">
+
+    <style>
+        body {
+            background-image: url("background1.gif");
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+
+        .form {
+            border: 2px solid black;
+            border-radius: 20px;
+            box-shadow: 10px 10px 20px white;
+            background-color: rgb(0, 0, 0,0.5);
+
+            width: 80%;
+            height: 90%;
+            margin-top: 100px;
+            margin-left: 100px;
+            margin-right: 100px;
+            margin-bottom: 50px;
+        }
+
+        fieldset {
+            font-family: 'Times New Roman';
+        }
+
+
+        #title {
+            font-style: oblique;
+            font-size: 95px;
+            text-align: center;
+            text-shadow: 3px 5px 3px rgb(14, 149, 32);
+            color: limegreen;
+        }
+
+        fieldset {
+            border: 2px solid rgb(238, 194, 234);
+            box-shadow: 10px 6px 25px rgb(18, 167, 4);
+            margin-bottom: 30px;
+            width: 80%;
+            background-color: rgb(0, 0, 0,0.5);
+            
+        }
+        legend{
+            color: white;
+            font-weight: bold;
+            font-size: xx-large;
+            border: 1px solid white;
+            background-color: darkolivegreen;
+            border-radius: 15px;
+        }
+         label {
+            text-align: justify;
+            font-size: 25px;
+            font-style: italic;
+            font-weight: bold;
+            margin-top: 45px;
+            color: white;
+        }
+
+        #login {
+            margin-right: 30px;
+            margin-top: 30px;
+            border-color: rgb(36, 99, 17);
+            color: darkgreen;
+            font-size: xx-large;
+        }
+
+        #login:active {
+            border-color: rgb(172, 208, 255);
+            background-color: rgb(172, 208, 255);
+
+        }
+
+        #about {
+            margin-top: 30px;
+            margin-right: 30px;
+            border-color: rgb(36, 99, 17);
+            color: darkgreen;
+            font-size: xx-large;
+        }
+
+        #about:active {
+            border-color: rgb(172, 208, 255);
+            background-color: rgb(172, 208, 255);
+        }
+
+        #contact {
+            margin-top: 30px;
+            border-color: rgb(36, 99, 17);
+            color: darkgreen;
+            font-size: xx-large;
+        }
+
+        #contact:active {
+            border-color: rgb(172, 208, 255);
+            background-color: rgb(172, 208, 255);
+        }
+
+        #start {
+            border-radius: 15px;
+            margin-right: 30px;
+            margin-top: 70px;
+            margin-bottom: 50px;
+            font-size: xx-large;
+            color: darkgreen;
+            border-color: rgb(34, 100, 28);
+        }
+
+        #start:active {
+            border-color: rgb(172, 208, 255);
+            background-color: rgb(172, 208, 255);
+        }
+
+        #cancel {
+            border-radius: 15px;
+            margin-right: 30px;
+            margin-top: 70px;
+            margin-bottom: 50px;
+            font-size: xx-large;
+            color: darkgreen;
+            border-color: rgb(17, 87, 20);
+        }
+
+        #table {
+            background-color: rgb(0, 0, 0,0.5);
+            width: 85%;
+            height: 40%;
+            margin-top: 10%;
+            margin-bottom: 10%;
+        }
+        #cv {
+            /* border: 1px solid rgb(255, 255, 255); */
+            text-align: center;
+            text-shadow: 3px 5px 3px rgb(14, 149, 32);
+            font-size: 40px;
+            color: white;
+            font-family: serif;
+            
+        }
+
+        .res,
+        .res2,
+        .res4 {
+            /* border: 1px solid rgb(255, 255, 255); */
+            font-size: x-large;
+            color: azure;
+            size: 500px;
+            /* width: 50%; */
+            padding: 20px;
+
+        }
+
+        .res1,
+        .res3 {
+            color: azure;
+            font-size: x-large;
+            size: 800px;
+            /* width: 85%; */
+            padding: 30px;
+        }
+
+        img {
+            border-radius: 50px;
+            width: 50%x;
+        }
+
+        button {
+            border-radius: 60px;
+            font-size: 20px;
+        }
+
+        button:hover {
+            border-radius: 60px;
+            background-color: rgb(132, 228, 132);
+            font-size: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <center>
+        <form class="form">
+            <a href="login.html"><button id="login" type="button">LOGIN</button></a>
+            <a href="about.html"><button id="about" type="button">ABOUT</button></a>
+            <a href="contact.html"><button id="contact" type="button">CONTACT</button></a>
+
+            <p id="title">Online Escape Room Puzzle</p>
+
+            <fieldset>
+                <legend>Description</legend>
+                <label>An online escape room puzzle is a digital adaptation of the traditional
+                    physical escape game, where participants are "locked" in a virtual environment like a website or app
+                    instead of a physical room. To complete their mission or "escape," players must collaborate remotely
+                    or work solo to uncover hidden clues, decode complex ciphers, and solve logic-based challenges built
+                    into the digital interface. These experiences often feature immersive themes—ranging from historical
+                    mysteries to modern scientific quests—that turn standard problem-solving into an interactive
+                    narrative. By replacing physical locks with digital barriers like password-protected pages and
+                    interactive media, online escape rooms provide a flexible and accessible platform for entertainment,
+                    team-building, and educational storytelling.
+                    <br><br>
+                    <b>Are you ready to start?</b></label>
+            </fieldset>
+
+            <a href="instruction.html"><button id="start" type="button">START</button></a>
+            <a href="login.html"><button type="button" id="cancel">CANCEL</button></a>
+        </form>
+        <form class="form">
+            <table id="table">
+                <tr>
+                    <td id = "cv" colspan="5">Curriculum Vitae</td>
+                </tr>
+                <tr>
+                    <td class="res" align="center"><img src="cristal.png" width="100"><br><br>
+                        <a href="B2_LabAct12_Ferriol.html"><button type="button">Rian Cristal Ferriol</button></a>
+                    </td>
+                    <td class="res1" align="center"><img src="chin.png" width="100"><br><br>
+                        <a href="B2_LabAct12_Requinto.html"><button type="button">Charlene Chin Requinto</button></a>
+                    </td>
+                    <td class="res2" align="center"><img src="carl.jpg" width="100"><br>
+                        <a href="B2_LabAct12_GajelaApril7.html"><button type="button">Edcarl Gajela</button></a>
+                    </td>
+                    <td class="res3" align="center"><img src="mark.png" width="100"><br>
+                        <a href="B2_LabAct11_April7.html"><button type="button">Mark Angelo Marino</button></a>
+                    </td>
+                    <td class="res4" align="center" colspan="2"><img src="john.jpg" width="100"><br>
+                        <a href="B2_LabAct12_Padilla.html"><button type="button">John Harold
+                                Padilla</button></a>
+                    </td>
+                </tr>
+            </table>
+
+        </form>
+    </center>
+
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Escape Room Puzzle</title>
+    <link rel="icon" type="image/png" href="fab.png">
+    
+    <style>
+        body{
+            background-image: url("background.gif") ;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+            
+        }
+        form{
+            
+            margin-top: 50px;
+            margin-left: 80px;
+            border-radius: 20px;
+            width: 40%;  
+            padding: 10px;
+            
+            
+        }
+        #log{
+            color: rgb(15, 216, 15);
+            font-weight: bolder;
+            font-size: 150px;
+            text-shadow: 2px 2px white;
+        }
+        label{
+            font-size: xx-large;
+            font-weight: bold;
+            color: rgb(15, 216, 15);
+
+        }
+        .input{
+            font-size: xx-large;
+            color: darkolivegreen;
+            margin-bottom: 60px;
+
+        }
+        .btn{
+           color: black;
+            font-size: 30px;
+            margin-bottom: 50px;
+            border-radius: 15px;
+        }
+        .btn:hover{
+            background-color: rgb(6, 105, 5);
+            color: azure;
+        }
+    </style>
+</head>
+<body>
+    <center><form action="Main.html">
+
+        <p id="log">Login</p>
+
+        <label for = "user">Username: </label>
+        <input type="text" class="input" name="username" pattern="cristal|charlene|carl|mark|harold" placeholder="Enter your username.." required>
+        <br><br>
+
+        <label for = "pass">Password: </label>
+        <input type="password" class="input" name="password" pattern="ferriol|requinto|gajela|marino|padilla" placeholder="Enter your pa.." required>
+        <br><br>
+
+        <input type="submit" class="btn" value="Login">
+        <input type="reset" class="btn" value="Reset">
+        
+    </form></center>
+</body>
+</html>
